@@ -21,32 +21,6 @@ The default experiments run on CPU without model downloads or paid inference.
 
 The earlier ARC Prize work and manuscript are documented as historical context. The framework below was implemented independently, and the tables report the experiments recorded in this repository. [Historical research](docs/HISTORICAL_RESEARCH.md) · [Research provenance](docs/RESEARCH_PROVENANCE.md)
 
-## Measured results
-
-### ARC-AGI-2 task exact match
-
-| Solver | Synthetic controls | Validation subset | Public evaluation |
-| --- | ---: | ---: | ---: |
-| Identity | 1/12 | 0/24 | 0/120 |
-| Geometry | 3/12 | 0/24 | — |
-| Object search | 5/12 | 0/24 | — |
-| DSL synthesis | 8/12 | 0/24 | — |
-| Compression-ranked synthesis | 8/12 | 0/24 | — |
-| Hybrid | 11/12 | 0/24 | 0/120 |
-
-The 12 synthetic controls were generated with known DSL programs. The validation subset comes from public training. The public evaluation column covers all 120 official public evaluation tasks and was run for identity and hybrid. The hybrid hit its candidate cap on 116 public tasks and its time limit on 4. [Public hybrid run](results/arc2-hybrid-9e56781b636561c4/run.json)
-
-### ARC-AGI-3
-
-| Toy policy | Full wins / episodes | Levels completed | Actions |
-| --- | ---: | ---: | ---: |
-| Random | 3/8 | 9 | 484 |
-| Novelty | 4/8 | 8 | 391 |
-| Memory | 4/8 | 12 | 398 |
-| Planner | 1/8 | 3 | 569 |
-| Combined | 1/8 | 5 | 581 |
-
-The toy matrix uses the same eight seeded scenarios for each policy. Memory exploration completed the most levels. The official SDK offline smoke test on LS20 and FT09 completed **0 levels in 160 actions** and returned an SDK scorecard of **0.0** for those two games. [Official smoke summary](results/official-sdk-smoke.json)
 
 [All experiment artifacts](results/) · [Paired comparisons](results/paired_comparisons.json) · [Controlled static chart](results/arc2-controlled-synthetic.png) · [Toy agent chart](results/arc3-toy.png)
 
