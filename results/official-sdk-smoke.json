@@ -1,0 +1,107 @@
+{
+  "id": "arc3-combined-efe1a654a94a6d75",
+  "schema": 1,
+  "benchmark": "arc3",
+  "algorithm": "combined",
+  "config": {
+    "mode": "offline",
+    "games": [
+      "ls20",
+      "ft09"
+    ],
+    "environments_dir": "environment_files",
+    "episodes": 1,
+    "seed": 0,
+    "algorithm": "combined",
+    "agent": {
+      "actions": 80,
+      "plan_nodes": 48,
+      "click_proposals": 8,
+      "seconds": 45,
+      "epsilon": 0.08,
+      "stagnation": 12
+    }
+  },
+  "dataset": {
+    "mode": "offline",
+    "games": [
+      "ls20-9607627b",
+      "ft09-0d8bbf25"
+    ],
+    "episodes_per_game": 1,
+    "version": "SDK game IDs",
+    "sdk_environment_files_sha256": "a3757e683dc40084de3cb124975135065c9f794a42b59fd1e0fef0b3a01cc17e"
+  },
+  "seed": 0,
+  "code_version": {
+    "git_base": "bc80b2a60f4b742d9dd70ee458e62ed3dd293569",
+    "source_sha256": "5fc2553318dff2b05f0d0eb6a2596516390e5f57c3d979c4947cef4b4707bb9e"
+  },
+  "dependencies": {
+    "arc-reasoning-lab": "0.1.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pydantic": "2.14.4",
+    "arc-agi": "0.9.10",
+    "arcengine": "0.9.3"
+  },
+  "hardware": {
+    "system": "Windows",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count": 4,
+    "python": "3.12.16"
+  },
+  "created_utc": "2026-11-29T11:26:51.759431+00:00",
+  "runtime_seconds": 9.018469200000254,
+  "metrics": {
+    "games_attempted": 2,
+    "episodes": 2,
+    "successful_episodes": 0,
+    "levels_completed": 0,
+    "levels_attempted": 2,
+    "action_count": 160,
+    "action_budget": 160,
+    "planning_seconds": 0.004701700005171006,
+    "mean_novel_states_per_action": 0.51875,
+    "peak_memory_json_bytes": 3303057,
+    "failures": {
+      "action_budget": 2
+    },
+    "sdk_scorecard_score": 0
+  },
+  "rows": [
+    {
+      "game": "ls20-9607627b",
+      "seed": 0,
+      "success": false,
+      "levels_completed": 0,
+      "levels_attempted": 1,
+      "action_count": 80,
+      "action_budget": 80,
+      "planning_seconds": 0,
+      "exploration_actions": 80,
+      "unique_states": 81,
+      "novel_states_per_action": 1,
+      "memory_json_bytes": 785724,
+      "runtime_seconds": 1.3712441999996372,
+      "failure": "action_budget"
+    },
+    {
+      "game": "ft09-0d8bbf25",
+      "seed": 0,
+      "success": false,
+      "levels_completed": 0,
+      "levels_attempted": 1,
+      "action_count": 80,
+      "action_budget": 80,
+      "planning_seconds": 0.004701700005171006,
+      "exploration_actions": 80,
+      "unique_states": 4,
+      "novel_states_per_action": 0.0375,
+      "memory_json_bytes": 3303057,
+      "runtime_seconds": 2.308234000000084,
+      "failure": "action_budget"
+    }
+  ]
+}

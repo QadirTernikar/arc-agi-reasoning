@@ -1,0 +1,9 @@
+mode: offline
+games: [ls20, ft09]
+episodes: 1
+seed: 0
+algorithm: combined
+agent:
+  actions: 80
+  plan_nodes: 48
+  seconds: 45

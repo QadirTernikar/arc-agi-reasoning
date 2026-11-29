@@ -1,0 +1,13 @@
+task_id,solved,test_matches,query_count,candidates,pruned,runtime_seconds,search_seconds,failure,search_status,stop_reason
+color_map,False,0,2,8,0,0.0021575999999186024,0.002136600000085309,no_consistent_program,no_consistent_program,exhausted
+crop_scale,False,0,2,8,0,0.0015346000000135973,0.0015179000001808163,no_consistent_program,no_consistent_program,exhausted
+drop_blue,False,0,2,8,0,0.0014420000006793998,0.0014253999997890787,no_consistent_program,no_consistent_program,exhausted
+identity,True,2,2,8,0,0.0013152999999874737,0.0013017000001127599,,consistent,exhausted
+object_box,False,0,2,8,0,0.0012212000001454726,0.001207899998917128,no_consistent_program,no_consistent_program,exhausted
+padding,False,0,2,8,0,0.001312599999437225,0.001299499999731779,no_consistent_program,no_consistent_program,exhausted
+reflect,True,2,2,8,0,0.0015375000002677552,0.0015246000002662186,,consistent,exhausted
+reflect_color,False,0,2,8,0,0.0013279000013426412,0.0013151000002835644,no_consistent_program,no_consistent_program,exhausted
+rotate,True,2,2,8,0,0.001348199999483768,0.0013352999994822312,,consistent,exhausted
+rotate_color,False,0,2,8,0,0.001296399999773712,0.0012839000009989832,no_consistent_program,no_consistent_program,exhausted
+scale,False,0,2,8,0,0.00123879999955534,0.0012276000015845057,no_consistent_program,no_consistent_program,exhausted
+tile,False,0,2,8,0,0.002435799999148003,0.002416600000287872,no_consistent_program,no_consistent_program,exhausted

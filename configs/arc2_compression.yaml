@@ -1,0 +1,10 @@
+dataset: data/ARC-AGI-2
+split: validation
+limit: 24
+seed: 1729
+algorithm: compression
+search:
+  depth: 2
+  beam: 18
+  candidates: 1000
+  seconds: 8

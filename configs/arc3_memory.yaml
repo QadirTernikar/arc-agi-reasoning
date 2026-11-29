@@ -1,0 +1,10 @@
+mode: toy
+games: [maze, switches]
+episodes: 4
+seed: 1729
+algorithm: memory
+agent:
+  actions: 80
+  plan_nodes: 48
+  click_proposals: 8
+  seconds: 20

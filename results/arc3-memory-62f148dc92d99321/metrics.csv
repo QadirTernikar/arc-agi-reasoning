@@ -1,0 +1,9 @@
+game,seed,success,levels_completed,levels_attempted,action_count,action_budget,planning_seconds,exploration_actions,unique_states,novel_states_per_action,memory_json_bytes,runtime_seconds,failure
+maze,1729,False,1,2,80,80,0.0,80,21,0.25,60144,0.17450260000077833,action_budget
+maze,1730,False,1,2,80,80,0.0,80,22,0.2625,60175,0.1203365000001213,action_budget
+maze,1731,False,1,2,80,80,0.0,80,26,0.3125,60130,0.16086399999949208,action_budget
+maze,1732,False,1,2,80,80,0.0,80,27,0.325,60075,0.15603900000132853,action_budget
+switches,1729,True,2,2,39,80,0.0,39,12,0.28205128205128205,29682,0.14847480000025826,
+switches,1730,True,2,2,13,80,0.0,13,7,0.46153846153846156,10327,0.04072730000007141,
+switches,1731,True,2,2,9,80,0.0,9,9,0.8888888888888888,7390,0.042789699999048025,
+switches,1732,True,2,2,17,80,0.0,17,10,0.5294117647058824,13349,0.08237819999885687,

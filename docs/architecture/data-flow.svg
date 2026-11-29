@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="356" viewBox="0 0 1040 356" role="img" aria-labelledby="title desc">
+  <title id="title">ARC Reasoning Lab architecture</title>
+  <desc id="desc">The static task pipeline goes from demonstrations to program search to exact-match judging. The interactive pipeline turns frames into transition memory and a policy action. Both pipelines emit versioned artifacts for the dashboard.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#8fa9c3"/>
+    </marker>
+    <style>
+      text { font: 15px system-ui, sans-serif; fill:#edf6fd }
+      .caption { fill:#abc0d5 }
+      .heading { font-size:19px; font-weight:650 }
+      .box { fill:#1b2c42; stroke:#38516b }
+      .flow { fill:none; stroke:#8fa9c3; stroke-width:1.8; marker-end:url(#arrow) }
+    </style>
+  </defs>
+  <rect width="1040" height="356" rx="22" fill="#101722"/>
+  <text class="heading" x="36" y="49" fill="#78dfc3">ARC-AGI-2 · Static</text>
+  <text class="heading" x="36" y="185" fill="#78dfc3">ARC-AGI-3 · Interactive</text>
+  <g class="box">
+    <rect x="36" y="66" width="210" height="75" rx="12"/>
+    <rect x="278" y="66" width="210" height="75" rx="12"/>
+    <rect x="520" y="66" width="213" height="75" rx="12"/>
+    <rect x="36" y="202" width="210" height="75" rx="12"/>
+    <rect x="278" y="202" width="210" height="75" rx="12"/>
+    <rect x="520" y="202" width="213" height="75" rx="12"/>
+    <rect x="789" y="120" width="215" height="105" rx="14" fill="#163a3b" stroke="#56c1a5"/>
+  </g>
+  <g class="flow">
+    <path d="M246 103H274"/><path d="M488 103H516"/><path d="M733 103H761V149H785"/>
+    <path d="M246 240H274"/><path d="M488 240H516"/><path d="M733 240H761V198H785"/>
+    <path d="M626 277V307H140V281"/>
+  </g>
+  <g>
+    <text x="52" y="96">Demonstrations + queries</text><text class="caption" x="52" y="120">Blind task boundary</text>
+    <text x="294" y="96">Object and DSL search</text><text class="caption" x="294" y="120">Residual + program costs</text>
+    <text x="536" y="96">Exact-match judge</text><text class="caption" x="536" y="120">Two trials per query</text>
+    <text x="52" y="232">SDK or toy world</text><text class="caption" x="52" y="256">Frames + legal actions</text>
+    <text x="294" y="232">Transition memory</text><text class="caption" x="294" y="256">Visits, changes, outcomes</text>
+    <text x="536" y="232">Action selection</text><text class="caption" x="536" y="256">Exploration + bounded BFS</text>
+    <text x="808" y="163">Experiment registry</text><text class="caption" x="808" y="187">CSV, JSON and replay</text>
+    <text class="caption" x="288" y="333">Apply action and observe its result</text>
+  </g>
+</svg>

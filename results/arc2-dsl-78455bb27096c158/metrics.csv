@@ -1,0 +1,13 @@
+task_id,solved,test_matches,query_count,candidates,pruned,runtime_seconds,search_seconds,failure,search_status,stop_reason
+color_map,False,0,2,1000,338,0.4140367999989394,0.4062982000014017,candidate_budget,candidate_budget,candidate_budget
+crop_scale,False,0,2,1000,341,0.3414020999989589,0.33844439999847964,candidate_budget,candidate_budget,candidate_budget
+drop_blue,True,2,2,1000,329,0.3902034000002459,0.38842680000016117,,consistent,candidate_budget
+identity,True,2,2,1000,330,0.3284144999997807,0.3260174000006373,,consistent,candidate_budget
+object_box,True,2,2,1000,465,0.28178139999909035,0.2805225000010978,,consistent,candidate_budget
+padding,True,2,2,1000,309,0.4505879000007553,0.44807070000024396,,consistent,candidate_budget
+reflect,True,2,2,1000,379,0.3041979000008723,0.30265330000111135,,consistent,candidate_budget
+reflect_color,False,0,2,1000,346,0.31615939999937837,0.31422639999982493,candidate_budget,candidate_budget,candidate_budget
+rotate,True,2,2,1000,368,0.4580055000005814,0.4563104000008025,,consistent,candidate_budget
+rotate_color,False,0,2,1000,345,0.7444871999996394,0.7395498000005318,candidate_budget,candidate_budget,candidate_budget
+scale,True,2,2,1000,345,0.3848159000008309,0.3789118000004237,,consistent,candidate_budget
+tile,True,2,2,1000,291,0.6704669999999169,0.6660233000002336,,consistent,candidate_budget

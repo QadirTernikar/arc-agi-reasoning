@@ -1,0 +1,13 @@
+task_id,solved,test_matches,query_count,candidates,pruned,runtime_seconds,search_seconds,failure,search_status,stop_reason
+color_map,False,0,2,1,0,0.0001477999994676793,0.00013050000052317046,test_mismatch,no_consistent_program,exhausted
+crop_scale,False,0,2,1,0,9.560000034980476e-05,8.580000030633528e-05,test_mismatch,no_consistent_program,exhausted
+drop_blue,False,0,2,1,0,7.329999971261714e-05,6.609999945794698e-05,test_mismatch,no_consistent_program,exhausted
+identity,True,2,2,1,0,9.329999920737464e-05,8.440000055998098e-05,,consistent,exhausted
+object_box,False,0,2,1,0,6.269999903452117e-05,5.4799998906673864e-05,test_mismatch,no_consistent_program,exhausted
+padding,False,0,2,1,0,0.00011319999975967221,0.0001052999996318249,test_mismatch,no_consistent_program,exhausted
+reflect,False,0,2,1,0,7.9100000220933e-05,5.690000034519471e-05,test_mismatch,no_consistent_program,exhausted
+reflect_color,False,0,2,1,0,6.500000017695129e-05,5.740000051446259e-05,test_mismatch,no_consistent_program,exhausted
+rotate,False,0,2,1,0,6.84000006003771e-05,6.219999886525329e-05,test_mismatch,no_consistent_program,exhausted
+rotate_color,False,0,2,1,0,8.440000055998098e-05,5.8400000852998346e-05,test_mismatch,no_consistent_program,exhausted
+scale,False,0,2,1,0,8.8099999629776e-05,7.990000085555948e-05,test_mismatch,no_consistent_program,exhausted
+tile,False,0,2,1,0,7.499999992433004e-05,6.740000026184134e-05,test_mismatch,no_consistent_program,exhausted
